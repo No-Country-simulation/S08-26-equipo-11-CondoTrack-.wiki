@@ -34,13 +34,12 @@ El flujo completo abarca desde la solicitud inicial hasta la resolución trazabl
 ## 👥 4. Equipo del Proyecto
 
 ### 💻 Desarrollo Backend
-* **Justina Multigliengo** - Backend Developer
-* **Marcos Soria** - Backend Developer (Manejo de GitHub)
+* **Justina Mutigliengo** - Backend Developer
+* **Marcos Soria** - Backend Developer / gestión de GitHub
 
 ### 📱 Desarrollo Frontend & Liderazgo
 * **Alejandro Camacho** - Project Manager / Full Stack
-* **Laura Espindola** - Frontend Developer
-* **Valen Flores** - Frontend Developer
+* **Alejandro Anchundia** - Frontend Developer
 
 ### 🎨 Calidad (QA)
 * **Maria Grillo** - QA Tester / QA Lead
